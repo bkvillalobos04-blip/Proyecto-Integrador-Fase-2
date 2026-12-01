@@ -1,0 +1,7 @@
+# Dependencias verificadas el 30/11/2026 contra la documentación oficial
+# de Microsoft Foundry (Quickstart: Get started with Microsoft Foundry SDK).
+# El quickstart exige azure-ai-projects >= 2.3.0 (API de proyectos Foundry nueva).
+azure-ai-projects==2.11.0
+azure-identity==1.27.0
+python-dotenv==1.2.4
+openai==3.60.0
