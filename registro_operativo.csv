@@ -1,0 +1,3 @@
+id,tipo,empleado_usuario,fecha,detalle,estado
+V-01,vacaciones,Ana López,01/10/2026,"Solicitud de vacaciones con inicio 20/10/2026; anticipación 19 días; autorización en blanco",pendiente de autorización
+ST-002,soporte técnico,sin registro,sin fecha,"Falla de equipo; falta número de inventario del equipo y descripción específica del problema",incompleto
