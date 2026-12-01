@@ -161,11 +161,9 @@ Para pegar una captura en Word: clic en el marcador, Eliminar, y luego
 
 ## Paso 8 — Entrega
 
-1. Sube la carpeta completa (o el ZIP) al canal de Teams del curso
-   que indicó el tutor.
-2. Envía el ZIP por correo al tutor (tutor.cpfia43@infotec.mx)
-   respondiendo a su correo del checklist, para que te dé
-   retroalimentación.
+1. Sube el proyecto terminado a tu repositorio de GitHub como portafolio práctico (esta es la vía de entrega indicada en el checklist de la Semana 16 del tutor).
+2. Responde al correo del tutor (tutor.cpfia43@infotec.mx) compartiendo el enlace del repositorio, el proyecto desplegado o la documentación, para recibir retroalimentación personalizada.
+3. La subida al canal de Teams del curso es solo un respaldo opcional, no la entrega obligatoria.
 
 ## Qué hace el código
 
